@@ -1,10 +1,10 @@
 /**
  * SRC-20 Token Encoder/Decoder
  *
- * Production-compatible implementation matching BTCStampsExplorer exactly
+ * Production-compatible implementation matching stampchain.io exactly
  * Uses direct data embedding in P2WSH script hashes
  *
- * Reference: BTCStampsExplorer/utils/decodeSrc20OlgaTx.ts
+ * Reference: stampchain.io/utils/decodeSrc20OlgaTx.ts
  */
 
 import * as bitcoin from 'bitcoinjs-lib';
@@ -46,7 +46,7 @@ const DEFAULT_MAX_OUTPUTS = Math.floor(
 
 /**
  * SRC-20 Encoder Implementation
- * Matches BTCStampsExplorer production exactly
+ * Matches stampchain.io production exactly
  */
 export class SRC20Encoder {
   constructor(_network: bitcoin.Network = bitcoin.networks.bitcoin) {
@@ -293,7 +293,7 @@ export class SRC20Encoder {
 
   /**
    * Decode SRC-20 data from transaction
-   * Matches BTCStampsExplorer/utils/decodeSrc20OlgaTx.ts
+   * Matches stampchain.io/utils/decodeSrc20OlgaTx.ts
    */
   async decode(tx: bitcoin.Transaction): Promise<SRC20Data | null> {
     try {

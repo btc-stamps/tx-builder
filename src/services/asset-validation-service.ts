@@ -5,7 +5,7 @@
  * Integrates with Counterparty API to check asset availability and generate
  * collision-free asset names.
  *
- * Based on BTCStampsExplorer/server/services/stamp/stampValidationService.ts
+ * Based on stampchain.io/server/services/stamp/stampValidationService.ts
  */
 
 /**
