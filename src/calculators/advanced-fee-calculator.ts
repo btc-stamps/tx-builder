@@ -1,7 +1,7 @@
 /**
  * Advanced Fee Calculator for Bitcoin Stamps
  * Provides stamp-specific optimizations to achieve 10-20% cost reduction
- * Uses normalized satsPerVB for consistency with BTCStampsExplorer
+ * Uses normalized satsPerVB for consistency with stampchain.io
  */
 
 import { Buffer } from 'node:buffer';

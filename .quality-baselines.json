@@ -1,0 +1,16 @@
+{
+  "schema_version": "1.0.0",
+  "project_name": "tx-builder",
+  "runtime": "deno",
+  "package_manager": "deno",
+  "baselines": {
+    "lint_errors_threshold": 0,
+    "test_coverage_threshold": 70.0,
+    "critical_issues_threshold": 0,
+    "format_errors_threshold": 0,
+    "type_errors_threshold": 20
+  },
+  "metrics_history": [],
+  "last_updated": "2026-01-29T17:28:41.407933Z",
+  "auto_update_on_improvement": true
+}

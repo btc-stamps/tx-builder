@@ -1,7 +1,7 @@
 /**
  * Base UTXO Provider
  * Common functionality for all provider implementations
- * Includes fee normalization for consistency with BTCStampsExplorer
+ * Includes fee normalization for consistency with stampchain.io
  */
 
 import * as bitcoin from 'bitcoinjs-lib';
