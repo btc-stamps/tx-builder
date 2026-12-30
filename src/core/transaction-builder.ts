@@ -84,7 +84,7 @@ export class TransactionBuilder implements ITransactionBuilder {
     this.config = {
       network: config.network,
       dustThreshold: config.dustThreshold ?? 546,
-      defaultFeeRate: config.defaultFeeRate ?? 15, // Updated to match BTCStampsExplorer standard
+      defaultFeeRate: config.defaultFeeRate ?? 15, // Updated to match stampchain.io standard
       defaultRbf: config.defaultRbf ?? true,
     };
 

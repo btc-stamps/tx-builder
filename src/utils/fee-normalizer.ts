@@ -1,6 +1,6 @@
 /**
  * Fee Normalizer - Standardizes all fee handling to use satsPerVB
- * Ensures consistency with BTCStampsExplorer production API
+ * Ensures consistency with stampchain.io production API
  */
 
 import { Buffer } from 'node:buffer';
@@ -37,7 +37,7 @@ export interface StandardFeeLevels {
 
 /**
  * FeeNormalizer - Centralized fee handling with satsPerVB as primary unit
- * Matches BTCStampsExplorer production behavior
+ * Matches stampchain.io production behavior
  */
 export class FeeNormalizer {
   // Standard conversion factors
@@ -69,7 +69,7 @@ export class FeeNormalizer {
     default: 0, // Fallback for unknown types
   };
 
-  // BTCStampsExplorer standard fee levels (satsPerVB)
+  // stampchain.io standard fee levels (satsPerVB)
   private static readonly BTCSTAMPS_EXPLORER_STANDARDS: StandardFeeLevels = {
     low: {
       satsPerVB: 8,
@@ -290,7 +290,7 @@ export class FeeNormalizer {
         break;
 
       case 'explorer':
-        // BTCStampsExplorer returns satsPerVB directly
+        // stampchain.io returns satsPerVB directly
         if (typeof rate === 'number') {
           satsPerVB = Math.ceil(rate);
         } else if (rate && typeof rate.satsPerVB === 'number') {
@@ -331,7 +331,7 @@ export class FeeNormalizer {
   }
 
   /**
-   * Get standard fee levels matching BTCStampsExplorer production
+   * Get standard fee levels matching stampchain.io production
    */
   static getStandardFeeLevel(priority: FeePriority): NormalizedFeeRate {
     return { ...this.BTCSTAMPS_EXPLORER_STANDARDS[priority] };

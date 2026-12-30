@@ -2,7 +2,7 @@
  * SRC-20 Compression Utilities
  *
  * Provides zlib compression and msgpack encoding for SRC-20 data
- * to reduce transaction size and costs. Compatible with BTCStampsExplorer
+ * to reduce transaction size and costs. Compatible with stampchain.io
  * decodeSrc20OlgaTx decoder which supports both compressed and uncompressed formats.
  */
 

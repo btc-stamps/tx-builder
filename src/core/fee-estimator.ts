@@ -1,7 +1,7 @@
 /**
  * Enhanced Fee Estimator Implementation
  * Provides accurate witness size calculation and dynamic dust thresholds
- * Uses normalized satsPerVB for consistency with BTCStampsExplorer
+ * Uses normalized satsPerVB for consistency with stampchain.io
  */
 
 import type {
@@ -142,7 +142,7 @@ export class FeeEstimator implements IFeeEstimator {
       console.warn(`Fee provider ${this.options.provider} failed:`, error);
     }
 
-    // Fallback to BTCStampsExplorer standard rates (already normalized)
+    // Fallback to stampchain.io standard rates (already normalized)
     const standardRates = FeeNormalizer.getAllStandardFeeLevels();
     return {
       low: standardRates.low.satsPerVB,
@@ -480,7 +480,7 @@ export class FeeEstimator implements IFeeEstimator {
       console.warn(`Fee provider ${this.options.provider} failed:`, error);
     }
 
-    // Fallback to BTCStampsExplorer standard rates
+    // Fallback to stampchain.io standard rates
     return FeeNormalizer.getAllStandardFeeLevels();
   }
 

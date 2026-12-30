@@ -1,7 +1,7 @@
 /**
  * SRC-20 Specific Fee Calculator
  * Implements stamp-specific fee rules and minimum value requirements
- * Uses normalized satsPerVB for consistency with BTCStampsExplorer
+ * Uses normalized satsPerVB for consistency with stampchain.io
  */
 
 import { Buffer } from 'node:buffer';
